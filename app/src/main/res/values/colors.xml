@@ -1,0 +1,13 @@
+<resources>
+    <!-- Existing theme colors (keep yours if already exist) -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Missing colors from dialog_level_end.xml -->
+    <color name="gray_200">#CCCCCC</color>
+    <color name="neon_red">#FF4A6E</color>
+    <color name="neon_cyan">#4AFFFF</color>
+    <color name="neon_purple">#B026FF</color>
+
+
+</resources>

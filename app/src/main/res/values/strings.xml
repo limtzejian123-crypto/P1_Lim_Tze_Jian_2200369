@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Name -->
+    <string name="app_name">Individual Game</string>
+
+    <!-- Main Menu -->
+    <string name="start_game">Start Game</string>
+    <string name="view_scores">High Scores</string>
+    <string name="exit">Exit</string>
+
+    <!-- Game UI -->
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+
+    <!-- Display Formats -->
+    <string name="time_display">Time: %1$.1fs</string>
+    <string name="score_display">Score: %1$d</string>
+    <string name="level_display">Level %1$d</string>
+
+    <!-- Level Start Dialog -->
+    <string name="level_title">LEVEL %1$d</string>
+    <string name="level_message">Get ready, %1$s!</string>
+    <string name="start">START</string>
+
+    <!-- Level End Dialog -->
+    <string name="level_end_title">LEVEL %1$d COMPLETE</string>
+    <string name="level_end_score">Score: %1$d</string>
+    <string name="end_game">END</string>
+    <string name="next_level">NEXT</string>
+
+    <!-- High Score Dialog -->
+    <string name="highscore_title">🎉 NEW HIGH SCORE! 🎉</string>
+    <string name="highscore_message">%1$s, you scored %2$d points!</string>
+    <string name="ok">OK</string>
+
+    <!-- Name Entry Dialog -->
+    <string name="enter_name_title">Enter Your Name</string>
+    <string name="enter_name_hint">Your Name</string>
+    <string name="cancel">Cancel</string>
+
+</resources>
